@@ -14,6 +14,12 @@ We had three hours, a JSON API, and a problem that got harder every "day".
 
 *Same customers, same truck. Left: our first attempt. Middle: what we submitted. Right: one post-competition improvement.*
 
+<p align="center">
+  <img src="assets/scoreboard_2025_optimization.png" alt="CS Games 2025 Optimization scoreboard, top 5: uOttaCommit 2nd with 97.5" width="780">
+  <br>
+  <sub>Official results on the <a href="https://scoreboard.csgames.org/">CS Games scoreboard</a> (select <i>2025 – Université Laval</i>, then <i>Optimization</i>). uOttaCommit: 97.5 / 100, 2nd of 22 teams.</sub>
+</p>
+
 ---
 
 ## The problem

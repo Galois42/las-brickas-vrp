@@ -111,14 +111,9 @@ assets/         figures
 results/        written by tools/run_all.py (git-ignored)
 ```
 
-## What I'd do next
-
-- **Or-opt and 3-opt** moves on day 2; 2-opt alone already gave −12%.
-- **Split the day-3 problem in two**: decide which warehouse serves which units (a transportation problem, solvable exactly as a linear program), then route each truck.
-- **Benchmark against OR-Tools** to measure the gap between our heuristics and a dedicated solver.
 
 ## Credits
 
-- **Ethan Sue** ([@Garklein](https://github.com/Garklein)), teammate: the original nearest-neighbour solver for day 2 and the first day-3 solver, which the later versions build on.
+- **Ethan Sue** ([@Garklein](https://github.com/Garklein)), teammate.
 - **CS Games** organisers, for the problem and the data in `data/`.
 - **Emilien Breton** and the **uOttawa Computer Science Club**, for making our participation possible.

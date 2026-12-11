@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+# solution files written by competition scripts when run from data/
+data/solution_*.json
+results/

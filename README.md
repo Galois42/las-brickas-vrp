@@ -1,7 +1,7 @@
 # Las Brickas: vehicle routing under a 3-hour clock
 
 **🥈 2nd place out of 22 university teams, Optimization Competition, CS Games 2025**
-Team **uOttaCommit**, University of Ottawa: [@Galois42](https://github.com/Galois42) and Ethan Sue ([@Garklein](https://github.com/Garklein))
+Team **uOttaCommit**, University of Ottawa: Anas Bourfia [@Galois42](https://github.com/Galois42) and Ethan Sue ([@Garklein](https://github.com/Garklein))
 
 ![Python](https://img.shields.io/badge/Python-3.10+-257de0?logo=python&logoColor=white)
 ![Problem](https://img.shields.io/badge/problem-Vehicle%20Routing-191919)
